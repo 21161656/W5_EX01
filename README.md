@@ -1,10 +1,12 @@
 # Week 5 Example 1 — Sprite Sheet Animation
 
-## What This Example Demonstrates
+## Project Title: Super Mario Peach
 
-> **Note for students:** This section is included in example files only to help you study. Do not include it in your Side Quest submissions.
+## Setup & Interaction:
 
-This example introduces sprite sheet animation by loading a single image file and drawing one frame at a time to create a walking character that faces the correct direction.
+Open the link from your browser to play the game.
+
+Use the WASD keys to guide your player to all the peaches before going 
 
 - **Sprite sheet** — a single image containing all animation frames arranged in a grid; one row per direction, one column per frame
 - **`preload()`** — loads the sprite sheet image before `setup()` runs so it is ready to use immediately
